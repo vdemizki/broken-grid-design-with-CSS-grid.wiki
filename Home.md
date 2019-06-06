@@ -64,6 +64,8 @@ And how it looks in the our css file:
 
 If you have done this with all items we are at the end of the placement process. Of course, we're not all done. The fine sleeping is still missing. The pictures have to be integrated into the `<div>` as background and the texts may have to be aligned. These are all just small things that can be controlled with Basis CSS. That's why I don't go into this here. If the result doesn't look as intended, a look into the source code is advisable.
 
+The functions of the css grid layout used here are fundemental but only cover a small part of the functionality. CSS grid layout is much bigger and more versatile. If you are interested I recommend the following websites to extend and consolidate your knowledge.
+
 ### Here are some helpful websites
 * [CSS Grid - information](https://www.w3schools.com/css/css_grid.asp)
 * [CSS Grid - complete guide](https://css-tricks.com/snippets/css/complete-guide-grid/)
