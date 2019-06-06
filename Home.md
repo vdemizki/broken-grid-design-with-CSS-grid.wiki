@@ -1,4 +1,4 @@
-### How can you create a website that follows Broken Grid's approaches using only css grid? Below you can see such a design of a website, which we want to implement step by step. 
+### How can you create a website that follows Broken Grid's approaches using only css grid? Below you can see such a design of a website, which we want to implement step by step with the help of "css grid layout". 
 
 ![finished website](https://github.com/vdemizki/broken-grid-design-with-CSS-grid/blob/master/images/broken-grid-example/finished-website-example.png)
 
@@ -55,7 +55,11 @@ Now we just have to place the desired content with the previously numbered lines
 
 ![grid-item](https://github.com/vdemizki/broken-grid-design-with-CSS-grid/blob/master/images/broken-grid-example/grid-item.png)
 
-If you have done this with all items we are at the end of the placement process. Of course, we're not all done. The fine sleeping is still missing. The pictures have to be integrated into the <div> as background and the texts may have to be aligned. These are all just small things that can be controlled with basic CSS. These are all just small things that can be controlled with Basis CSS. That's why I don't go into this here. If the result doesn't look as intended, a look into the source code is advisable.
+If you have done this with all items we are at the end of the placement process. Of course, we're not all done. The fine sleeping is still missing. The pictures have to be integrated into the `<div>` as background and the texts may have to be aligned. These are all just small things that can be controlled with Basis CSS. That's why I don't go into this here. If the result doesn't look as intended, a look into the source code is advisable.
 
-## Helpful websites
-
+### Helpful websites
+[CSS Grid - information](https://www.w3schools.com/css/css_grid.asp)
+[CSS Grid - complete guide](https://css-tricks.com/snippets/css/complete-guide-grid/)
+[CSS Grid - usage examples](https://gridbyexample.com/examples/)
+[CSS Grid - learning game](https://cssgridgarden.com/#de)
+[CSS Grid - grid generator](http://griddy.io/)
