@@ -55,7 +55,14 @@ Now we just have to place the desired content with the previously numbered lines
 
 ![grid-item](https://github.com/vdemizki/broken-grid-design-with-CSS-grid/blob/master/images/broken-grid-example/grid-item.png)
 
-If you have done this with all items we are at the end of the placement process. Of course, we're not all done. The fine sleeping is still missing. The pictures have to be integrated into the `> <div>` as background and the texts may have to be aligned. These are all just small things that can be controlled with Basis CSS. That's why I don't go into this here. If the result doesn't look as intended, a look into the source code is advisable.
+And how it looks in the our css file:
+
+    .logo {
+      grid-column: 2/3;
+      grid-row: 2/4;
+    }
+
+If you have done this with all items we are at the end of the placement process. Of course, we're not all done. The fine sleeping is still missing. The pictures have to be integrated into the `<div>` as background and the texts may have to be aligned. These are all just small things that can be controlled with Basis CSS. That's why I don't go into this here. If the result doesn't look as intended, a look into the source code is advisable.
 
 ### Here are some helpful websites
 * [CSS Grid - information](https://www.w3schools.com/css/css_grid.asp)
